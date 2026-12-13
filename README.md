@@ -5,5 +5,6 @@
 </div>
 
 <div align="center">
-    <h3>A MSc Student in Computer Science at King Saud University.</h3>
+    <h3>MSc Computer Science student at **King Saud University** (2026–Present), working on **computer vision, NLP, and deep learning**. 
+      BSc (Hons) in Computer Science, University of Gezira (2025) — Senate Prize for Academic Excellence.</h3>
 </div>
